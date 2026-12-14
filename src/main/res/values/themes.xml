@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Base.Theme.WargaHubP05"
+        parent="Theme.AppCompat.Light.NoActionBar">
+    </style>
+
+    <style name="Theme.WargaHubP05"
+        parent="Base.Theme.WargaHubP05" />
+
+</resources>
